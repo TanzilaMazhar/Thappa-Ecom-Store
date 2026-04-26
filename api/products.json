@@ -1,0 +1,65 @@
+[
+    {
+        "id": "1",
+        "name": "Laptop",
+        "category": "Computers",
+        "price": "999.99",
+        "stock": "50",
+        "description": "Poweful laptop with a quad-core i5 processor, 8GB RAM, 256GB SSD and a 14-inch FHD Display",
+        "images": "laptop.png"
+    },
+    {
+        "id": "2",
+        "name": "SmartPhone",
+        "category": "Computers",
+        "price": "969.99",
+        "stock": "50",
+        "description": "Poweful laptop with a quad-core i5 processor, 8GB RAM, 256GB SSD and a 14-inch FHD Display",
+        "images": "mobiles.png"
+    },
+    {
+        "id": "3",
+        "name": "Wireless HeadPhones",
+        "category": "Computers",
+        "price": "990.99",
+        "stock": "50",
+        "description": "Poweful laptop with a quad-core i5 processor, 8GB RAM, 256GB SSD and a 14-inch FHD Display",
+        "images": "headphoneEcom.png"
+    },
+    {
+        "id": "4",
+        "name": "watches",
+        "category": "Computers",
+        "price": "919.99",
+        "stock": "50",
+        "description": "Poweful laptop with a quad-core i5 processor, 8GB RAM, 256GB SSD and a 14-inch FHD Display",
+        "images": "watch.png"
+    },
+    {
+        "id": "5",
+        "name": "Speaker",
+        "category": "Computers",
+        "price": "979.99",
+        "stock": "50",
+        "description": "Poweful laptop with a quad-core i5 processor, 8GB RAM, 256GB SSD and a 14-inch FHD Display",
+        "images": "speakers.png"
+    },
+    {
+        "id": "6",
+        "name": "Television",
+        "category": "Computers",
+        "price": "997.99",
+        "stock": "50",
+        "description": "Poweful laptop with a quad-core i5 processor, 8GB RAM, 256GB SSD and a 14-inch FHD Display",
+        "images": "tv.png"
+    },
+        {
+        "id": "7",
+        "name": "Tanzila Mazhar",
+        "category": "Computers",
+        "price": "997.99",
+        "stock": "50",
+        "description": "Poweful laptop with a quad-core i5 processor, 8GB RAM, 256GB SSD and a 14-inch FHD Display",
+        "images": "tv.png"
+    }
+]

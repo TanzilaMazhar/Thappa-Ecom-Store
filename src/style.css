@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+
+footer {
+    background-color: rgb(45, 43, 43);
+}
+
+footer h1 {
+    color: white;
+    font-weight: 500;
+}
+
+input{
+    background-color: rgb(26, 25, 25);
+}
